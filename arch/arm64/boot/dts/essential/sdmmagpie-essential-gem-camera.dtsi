@@ -254,6 +254,7 @@
 	};
 };
 
+/*
 &qupv3_se9_i2c {
 	stmvl53l1: stmvl53l1@29 {
 		compatible = "st,stmvl53l1";
@@ -263,3 +264,4 @@
 		intr-gpio = <93>;
 	};
 };
+*/
