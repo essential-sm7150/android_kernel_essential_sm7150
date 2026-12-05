@@ -6,9 +6,9 @@
 #include "../qcom/sdmmagpie-external-codec.dtsi"
 #include "../qcom/sdmmagpie-thermal-overlay.dtsi"
 #include "../qcom/sdmmagpie-sde-display.dtsi"
-#include "../qcom/sdmmagpie-camera-sensor-qrd.dtsi"
 
 #include "sdmmagpie-essential-gem-audio.dtsi"
+#include "sdmmagpie-essential-gem-camera.dtsi"
 #include "sdmmagpie-essential-gem-display.dtsi"
 #include "sdmmagpie-essential-gem-haptics.dtsi"
 #include "sdmmagpie-essential-gem-regulator.dtsi"
